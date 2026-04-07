@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+
+.container {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+    /* Animación de entrada */
+    animation: aparecer 1s ease;
+}
+
+/* Título */
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Input */
+input[type="number"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+    width: 90%;
+    outline: none;
+    transition: transform 0.3s;
+}
+
+/* Input efecto focus */
+input[type="number"]:focus {
+    transform: scale(1.05);
+}
+
+/* Botón */
+input[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover del botón */
+input[type="submit"]:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Resultado */
+h3 {
+    margin-top: 20px;
+    color: #76e02e;
+    animation: aparecerResultado 1s ease;
+}
+
+/* Animación del contenedor */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Animación del resultado */
+@keyframes aparecerResultado {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
